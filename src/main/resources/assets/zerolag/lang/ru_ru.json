@@ -1,0 +1,22 @@
+{
+  "itemGroup.zerolag": "ZeroLag",
+  "block.zerolag.atm": "Банкомат",
+  "block.zerolag.bank_terminal": "Банковский терминал",
+  "block.zerolag.slot_machine": "Игровой автомат",
+  "block.zerolag.roulette_table": "Стол рулетки",
+  "block.zerolag.camera": "Камера наблюдения",
+  "block.zerolag.safe": "Сейф",
+  "block.zerolag.apartment_door": "Дверь квартиры",
+  "block.zerolag.car_red": "Машина (красная)",
+  "block.zerolag.car_black": "Машина (чёрная)",
+  "block.zerolag.car_white": "Машина (белая)",
+  "block.zerolag.asphalt": "Асфальт",
+  "block.zerolag.concrete": "Бетон",
+  "block.zerolag.glass_tower": "Стекло башни",
+  "item.zerolag.ruble_1": "1 рубль",
+  "item.zerolag.ruble_100": "100 рублей",
+  "item.zerolag.ruble_1000": "1000 рублей",
+  "item.zerolag.credit_card": "Кредитная карта",
+  "item.zerolag.mortgage_document": "Договор ипотеки",
+  "item.zerolag.phone": "Телефон"
+}
