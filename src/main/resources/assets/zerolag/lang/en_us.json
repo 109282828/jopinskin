@@ -1,0 +1,22 @@
+{
+  "itemGroup.zerolag": "ZeroLag",
+  "block.zerolag.atm": "ATM",
+  "block.zerolag.bank_terminal": "Bank Terminal",
+  "block.zerolag.slot_machine": "Slot Machine",
+  "block.zerolag.roulette_table": "Roulette Table",
+  "block.zerolag.camera": "Security Camera",
+  "block.zerolag.safe": "Safe",
+  "block.zerolag.apartment_door": "Apartment Door",
+  "block.zerolag.car_red": "Car (Red)",
+  "block.zerolag.car_black": "Car (Black)",
+  "block.zerolag.car_white": "Car (White)",
+  "block.zerolag.asphalt": "Asphalt",
+  "block.zerolag.concrete": "Concrete",
+  "block.zerolag.glass_tower": "Tower Glass",
+  "item.zerolag.ruble_1": "1 Ruble",
+  "item.zerolag.ruble_100": "100 Rubles",
+  "item.zerolag.ruble_1000": "1000 Rubles",
+  "item.zerolag.credit_card": "Credit Card",
+  "item.zerolag.mortgage_document": "Mortgage Document",
+  "item.zerolag.phone": "Phone"
+}
